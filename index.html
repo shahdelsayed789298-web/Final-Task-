@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+   <html lang="ar" dir="rtl">
+
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <title> جافا سكريبت والتفاعل  في صفحات الويب </title>
+    <link rel="stylesheet" href="style.css" type="text/css" />
+     <style>
+    .box{
+ background: white;
+ padding: 25px;
+ border: 2px solid mediumturquoise;
+ border-radius:15px;
+ margin: 10px auto;
+ text-align: center;
+ box-shadow:0 6px 15px  lightblue;
+}
+.buttons-area {
+    margin: 20px 0;
+}
+
+button {
+    background-color: mediumturquoise;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: teal;
+}
+
+ 
+    </style>
+
+      </head>
+      
+      <body>
+        
+
+          <div class="box">
+         <h1>جافا سكريبت والتفاعل في صفحات الويب </h1>
+         <div class="buttons-area">
+    <button onclick="welcomeMessage()">رسالة ترحيب</button>
+    <button onclick="changeBackground()">تغيير لون الخلفية</button>
+</div>
+         <p class="shahd"><strong>اعداد الطالبة:</strong>شهد السيد صابر السيد سعودي. </p>
+         <p class="shahd"><strong>الرقم الجامعي:</strong>(2501360).</p>
+         <p class="shahd"><strong>السكشن:</strong>(83).</p>
+         <p class="shahd"><strong>تحت اشراف:</strong>د/ مها زغلول. </p>
+         <hr>
+         <h2>المقدمة:-</h2>
+         <p>
+        أصبحت مواقع الويب جزءاً أساسياً من الدراسة والعمل والتواصل. ولا يكفي أن تعرض الصفحة نصوصاً وصوراً فقط؛ 
+        فالمستخدم يتوقع أن يتفاعل معها، مثل الضغط على زر أو إدخال بيانات أو فتح قائمة. 
+        هنا يأتي دور <strong>JavaScript</strong> وهي لغة برمجة تضيف السلوك والحركة إلى صفحات الويب.
+    </p> <hr>
+
+    <h2>نبذة مختصرة عن الموضوع:-</h2>
+    <p>
+        <strong>JavaScript</strong> هي لغة برمجة تستخدم في المتصفح لتغيير محتوى الصفحة والاستجابة لأفعال المستخدم. 
+        ويمكن استخدامها أيضاً في بيئات أخرى، مثل الخوادم. وفي تطوير الويب تعمل غالباً مع <strong>HTML</strong> الذي ينظم المحتوى 
+        و <strong>CSS</strong> الذي يحدد المظهر، لتكوين تجربة متكاملة.
+    </p> <hr>
+    <h2>الفكرة العامة وأهميتها:-</h2>
+    <p>الفكرة الأساسية هي ربط ما يفعله المستخدم بما يحدث داخل الصفحة. فعندما ينقر المستخدم زراً، تستطيع 
+        <strong>JavaScript</strong> التقاط الحدث وتنفيذ تعليمات تغير النص أو تعرض رسالة أو تفتح قائمة. 
+        وهذا يجعل الموقع أكثر سهولة ووضوحاً، ويساعد على التحقق من البيانات وتحديث أجزاء من الصفحة دون إعادة تحميلها بالكامل.
+        </p><hr>
+        <h2>صورة معبرة عن لغات تطوير الويب:-</h2>
+        <div class="tac">
+        <img src="img.png"alt="تطبيقات الويب"width="300"><hr>
+         <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"alt="برمجه و تطوير"width="300"><hr>
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="برمجة وتطوير" width="300">
+        </div>
+        <hr>
+        <h2>عرض الموضوع:-</h2>
+        <h2>الأدوار الأساسية لتقنيات الويب:-</h2>
+        <table border="1" cellpadding="8"cellspacing="0">
+            <thead>
+                <tr>
+                 <th>التقنية </th>
+                 <th>وظيفتها </th>
+                 <th>مثال </th>
+                 </tr>
+                 </thead>
+            <tbody>
+                <tr>
+                <td><strong>HTML </strong></td>
+                <td>بناء المحتوى </td>
+                <td>عنوان وفقرة وزر </td>
+                </tr>
+                <tr>
+                <td><strong>CSS </strong></td>
+                <td>تنسيق المظهر </td>
+                <td>الوان وحجم الخط </td>
+                </tr>
+                <tr>
+                <td><strong>JAVASCRIPT </strong></td>
+                <td>اضافة السلوك والتفاعل </td>
+                <td>تغيير النص عند النقر </td>
+                </tr>
+                </tbody>
+                </table>
+                <hr>
+    <h2>كيف تحول JavaScript الصفحة إلى صفحة تفاعلية؟</h2>
+    <div>
+    <p><strong>1.تحديد العنصر:</strong>تستخدم ادوات للوصول إلى زر أو فقرة داخل الصفحة.</p>
+    <p><strong>2. الاستماع إلى الحدث:</strong> الحدث هو فعل أو تغيير يحدث في المتصفح، مثل <code>click</code> عند الضغط على زر أو <code>input</code> عند الكتابة.</p>
+    <p><strong>3. تنفيذ التعليمات:</strong> عند وقوع الحدث، تنفذ دالة برمجية فتغير النص أو اللون أو تعرض رسالة للمستخدم.</p> </div> <hr>
+
+    <h2>أمثلة أخرى على التفاعل:-</h2>
+    <div>
+    <ul>
+        <li><strong>القوائم والأزرار:</strong> فتح قائمة أو إظهار معلومات عند النقر.</li>
+        <li><strong>النماذج:</strong> التأكد من أن الحقول المطلوبة مكتملة قبل الإرسال.</li>
+        <li><strong>التحديث الديناميكي:</strong> تغيير النصوص أو عرض نتائج البحث دون إعادة تحميل الصفحة كاملة.</li>
+        <li><strong>الوسائط والألعاب:</strong> التحكم في تشغيل الفيديو وإضافة الحركة التفاعلية.</li>
+    </ul> </div> <hr>
+
+    <h2>نقاط يجب مراعاتها:-</h2>
+    <p>
+        ينبغي كتابة كود واضح واختباره على متصفحات وأجهزة مختلفة، مع مراعاة سهولة الاستخدام وإمكانية الوصول. 
+        كما أن <strong>JavaScript</strong> لا تستبدل <strong>HTML</strong> أو <strong>CSS</strong> بل تكمل دورهما. 
+        ويجب التحقق من البيانات المهمة على الخادم أيضاً، لأن التحقق داخل المتصفح وحده لا يكفي للأمان.
+    </p> <hr>
+
+    <h2>الخاتمة:-</h2>
+    <p>
+        تعد <strong>JavaScript</strong> من أهم أدوات تطوير الويب التفاعلي؛ إذ تربط بين أفعال المستخدم واستجابة الصفحة من خلال الأحداث والدوال والتعامل مع عناصر الصفحة. 
+        وباستخدامها بصورة منظمة، يمكن بناء مواقع أكثر فائدة ومرونة وسهولة في الاستخدام.
+    </p>
+    <hr>
+    <h2>المراجع:-</h2>
+    <ul>
+    <li>
+    <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events" target="_blank">
+                MDN Web Docs - Introduction to events
+            </a>
+            </li>
+            <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Events" target="_blank">
+                MDN Web Docs - DOM events
+                </a>
+                </li>
+                 </li>
+        <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank">
+                MDN Web Docs - JavaScript Guide
+            </a>
+        </li>
+                <li>
+            <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity" target="_blank">
+                MDN Web Docs - Adding interactivity with JavaScript 
+    </a>
+    </li>
+    </ul>
+  <script>
+  function welcomeMessage() {
+    alert("أهلاً وسهلاً بكم في صفحتي التفاعلية، أنا شهد السيد أرحب بكم!");
+  }
+
+  const colors = ["Turquoise", "teal", "aquamarine"];
+  let colorIndex = 0;
+
+  function changeBackground() {
+    document.body.style.backgroundColor = colors[colorIndex];
+    colorIndex = (colorIndex + 1) % colors.length;
+  }
+</script>
+ </body>
+</html>
